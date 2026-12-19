@@ -5,5 +5,5 @@ Compétences officielles pour agents IA afin d'utiliser **TonssBase** (`@tonssba
 ## Installation
 
 ```bash
-npx skills add deeloc2045/agent-skills
+npx skills add tonssbase/agent-skills
 ```
